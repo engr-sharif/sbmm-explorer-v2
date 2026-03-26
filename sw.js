@@ -1,4 +1,4 @@
-const CACHE = 'sbmm-rev2-v1';
+const CACHE = 'sbmm-rev2-v2';
 const ASSETS = [
   './index.html',
   './src/styles.css',
